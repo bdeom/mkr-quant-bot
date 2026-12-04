@@ -1,69 +1,69 @@
 {
-    "last_update": "2026-12-03 09:45:55 UTC",
+    "last_update": "2026-12-04 16:37:22 UTC",
     "portfolio": [
         {
             "Asset": "BNB/USDT",
             "Side": "SHORT",
-            "Weight": 0.1316,
-            "Forecast": 30.0,
+            "Weight": 0.1338,
+            "Forecast": 27.3,
             "Profit Factor": 3.0,
-            "Calmar": 0.1
-        },
-        {
-            "Asset": "LINK/USDT",
-            "Side": "SHORT",
-            "Weight": 0.1316,
-            "Forecast": 30.0,
-            "Profit Factor": 3.0,
-            "Calmar": 0.1
-        },
-        {
-            "Asset": "BTC/USDT",
-            "Side": "SHORT",
-            "Weight": 0.1295,
-            "Forecast": 29.51,
-            "Profit Factor": 2.97,
-            "Calmar": 0.1
-        },
-        {
-            "Asset": "ETH/USDT",
-            "Side": "SHORT",
-            "Weight": 0.1294,
-            "Forecast": 29.5,
-            "Profit Factor": 2.97,
-            "Calmar": 0.1
-        },
-        {
-            "Asset": "XRP/USDT",
-            "Side": "SHORT",
-            "Weight": 0.1294,
-            "Forecast": 29.5,
-            "Profit Factor": 2.97,
-            "Calmar": 0.1
-        },
-        {
-            "Asset": "SOL/USDT",
-            "Side": "SHORT",
-            "Weight": 0.126,
-            "Forecast": 28.72,
-            "Profit Factor": 2.91,
-            "Calmar": 0.1
-        },
-        {
-            "Asset": "ADA/USDT",
-            "Side": "SHORT",
-            "Weight": 0.1125,
-            "Forecast": 25.65,
-            "Profit Factor": 2.79,
-            "Calmar": 0.36
+            "Calmar": 0.72
         },
         {
             "Asset": "TIA/USDT",
             "Side": "SHORT",
-            "Weight": 0.1099,
-            "Forecast": 25.05,
-            "Profit Factor": 2.67,
-            "Calmar": 0.1
+            "Weight": 0.1338,
+            "Forecast": 27.3,
+            "Profit Factor": 3.0,
+            "Calmar": 0.72
+        },
+        {
+            "Asset": "DOT/USDT",
+            "Side": "SHORT",
+            "Weight": 0.1319,
+            "Forecast": 26.91,
+            "Profit Factor": 2.86,
+            "Calmar": 0.28
+        },
+        {
+            "Asset": "NEAR/USDT",
+            "Side": "SHORT",
+            "Weight": 0.1243,
+            "Forecast": 25.35,
+            "Profit Factor": 3.0,
+            "Calmar": 1.24
+        },
+        {
+            "Asset": "AVAX/USDT",
+            "Side": "SHORT",
+            "Weight": 0.1213,
+            "Forecast": 24.75,
+            "Profit Factor": 3.0,
+            "Calmar": 1.4
+        },
+        {
+            "Asset": "XRP/USDT",
+            "Side": "SHORT",
+            "Weight": 0.1209,
+            "Forecast": 24.67,
+            "Profit Factor": 2.76,
+            "Calmar": 0.52
+        },
+        {
+            "Asset": "BTC/USDT",
+            "Side": "SHORT",
+            "Weight": 0.12,
+            "Forecast": 24.47,
+            "Profit Factor": 2.89,
+            "Calmar": 1.08
+        },
+        {
+            "Asset": "ADA/USDT",
+            "Side": "SHORT",
+            "Weight": 0.114,
+            "Forecast": 23.25,
+            "Profit Factor": 3.0,
+            "Calmar": 1.8
         }
     ]
 }
